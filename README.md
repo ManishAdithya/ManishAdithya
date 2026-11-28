@@ -47,7 +47,7 @@ I'm a **Computer Science and Engineering** student at **Amrita Vishwa Vidyapeeth
       <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <h3>🗣️ <a href="https://github.com/ManishAdithya/Bhashify">AI Romanizer</a></h3>
+      <h3>🗣️ <a href="https://github.com/ManishAdithya/Bhashify">Bhashify</a></h3>
       LLM system that understands informal, dialect-rich <b>Romanized Telugu</b> (Telglish): translation, word-by-word explanations, Telugu script conversion and chat, with streaming and multi-turn memory.
       <br /><br />
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
