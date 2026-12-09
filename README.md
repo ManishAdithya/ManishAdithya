@@ -38,27 +38,6 @@ I'm a **Computer Science and Engineering** student at **Amrita Vishwa Vidyapeeth
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>👁️ <a href="https://github.com/ManishAdithya/BVI-navigation">BVI Navigation</a></h3>
-      Context-aware navigation assistant for visually impaired people. YOLO obstacle detection, hazard assessment, route memory and <b>HRTF spatial audio</b> through regular headphones.
-      <br /><br />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logo=yolo&logoColor=black" />
-      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
-      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🗣️ <a href="https://github.com/ManishAdithya/Bhashify">Bhashify</a></h3>
-      LLM system that understands informal, dialect-rich <b>Romanized Telugu</b> (Telglish): translation, word-by-word explanations, Telugu script conversion and chat, with streaming and multi-turn memory.
-      <br /><br />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/LLMs-412991?style=flat-square&logo=openai&logoColor=white" />
-      <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" />
-      <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3>📈 <a href="https://github.com/ManishAdithya/PrepTrack">PrepTrack</a></h3>
       Study hub for a college class, run by its students: notes, slides, past papers and exam dates with <b>community review</b>, an XP leaderboard, a forum and an exam countdown. Live for the EEE 2024 batch at Amrita, installable as a PWA. <a href="https://preptrack-app.vercel.app">Try it live →</a>
       <br /><br />
@@ -71,13 +50,36 @@ I'm a **Computer Science and Engineering** student at **Amrita Vishwa Vidyapeeth
       <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <h3>🐉 <a href="https://github.com/ManishAdithya/portfolio-os">Portfolio OS</a></h3>
-      My portfolio, built as a desktop operating system in the browser: windows, a terminal, games, achievements and animated cosmos wallpapers. <a href="https://5h3nron.vercel.app">Try it live →</a>
+      <h3>🛡️ <a href="https://github.com/ManishAdithya/Sentra">Sentra</a></h3>
+      Identity-aware screen guard for Windows: locks the PC when you walk away or someone else sits down, using <b>periocular (eye-region) biometrics</b> that work with a mask on. Runs fully on-device and stores only a revocable code, never a photo. <a href="https://sentra-auth.vercel.app">See it →</a>
       <br /><br />
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
+      <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=mediapipe&logoColor=white" />
+      <img src="https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white" />
+      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+      <img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🕵️ <a href="https://github.com/ManishAdithya/Quietweb">QuietWeb</a></h3>
+      Privacy-first Chrome extension that shows, in plain language, who a page talks to and what it learns about you: trackers, fingerprinting, cookies and third parties, with an <b>explainable 0–100 privacy score</b> and built-in tracker blocking. Local-only, no telemetry. <a href="https://quietweb.vercel.app">See it →</a>
+      <br /><br />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/Chrome_Extension_MV3-4285F4?style=flat-square&logo=googlechrome&logoColor=white" />
+      <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" />
+      <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
+      <img src="https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>👁️ <a href="https://github.com/ManishAdithya/BVI-navigation">BVI Navigation</a></h3>
+      Context-aware navigation assistant for visually impaired people. YOLO obstacle detection, hazard assessment, route memory and <b>HRTF spatial audio</b> through regular headphones.
+      <br /><br />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logo=yolo&logoColor=black" />
+      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
     </td>
   </tr>
 </table>
